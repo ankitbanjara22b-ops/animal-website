@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main1{
+    height: 100%;
+    width: 100%;
+    
+}
+    
+    #nav{
+    height: 30px;
+    width: 100%;
+    background-color: rgb(231, 228, 228);
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+}
+#nav a{
+    color: black;
+    text-decoration: none;
+}
+#main2{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    gap: 2%;
+    margin-top: 10px;
+    flex-wrap: wrap;
+      
+}
+
+.card{
+    height: 300px;
+    width: 220px;
+    background-color: rgb(244, 252, 249);
+    position: relative;
+    border-radius: 20px;
+     overflow: hidden;
+     
+    
+
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.bottom{
+    height: 40%;
+    width: 100%;
+    position: absolute;
+    bottom: -40%;
+    transition: all ease 0.3s;
+    background: linear-gradient(transparent, black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.bottom>h4{
+    padding: 2px 10px;
+    color: aliceblue;
+}
+.bottom>h3{
+     padding: 2px 10px;
+    color: aliceblue;
+}
+
+.card:hover .bottom{
+    bottom: 0%;
+}
+#center{
+    text-align: center;
+    padding-top: 30px;
+height: 490px;
+width: 100%;
+background-color: rgb(24, 14, 14);
+background-image: url(https://imgs.search.brave.com/DFNWatpEcODr5T80-eNBNu3JwcT2iWduxBi6wtkw4Gg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wZXRh/cGl4ZWwuY29tL2Fz/c2V0cy91cGxvYWRz/LzIwMjUvMTEvUnVu/bmVydXBfQW5pbWFs/UG9ydHJhaXRzQW1p/dF9Fc2hlbC04MDB4/NTM0LmpwZw);
+background-position: top;
+background-size: cover;
+}
+
+h2{
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     color: rgb(21, 24, 23);
+     font-weight: 100;
+}
+#center h4{
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     color: rgb(33, 28, 28);
+     font-weight: 50px;
+}
+#link{
+padding: 10px;
+    margin: 10px 10px;
+   
+}
+button{
+background-color:transparent;
+color: rgb(22, 23, 24);
+padding: 2px 10px;
+border-radius: 50px;
+}
